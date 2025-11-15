@@ -1,0 +1,166 @@
+{% extends "base.html" %}
+
+{% block title %}Contact Us - KB Visa Consultant{% endblock %}
+
+{% block meta %}
+<meta name="description" content="Get in touch with KB Visa Consultant. Book a free consultation, ask questions, or get expert visa advice. We're here to help with all your immigration needs.">
+{% endblock %}
+
+{% block content %}
+<section class="hero" style="background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);">
+    <div class="hero-content">
+        <h1>Get In Touch</h1>
+        <p>We're here to help you achieve your immigration goals</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="company-summary">
+        <h2 style="color: var(--primary-color); margin-bottom: 1rem;">Contact KB Visa Consultant</h2>
+        <p>Have questions about visa services? Ready to start your application? Or need expert advice on your immigration options? Our team is here to help. Fill out the form below, and we'll get back to you within 24 hours. For urgent inquiries, please call us directly. We offer free initial consultations to help you understand your options and determine the best path forward for your visa needs.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; margin: 3rem 0;">
+        <div>
+            <form id="contactForm" class="contact-form" method="POST" action="/contact">
+                <div id="formMessage"></div>
+                
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Service Interested In *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <optgroup label="Visa Services">
+                            <option value="super-visa">1. Super Visa</option>
+                            <option value="visitor-visa">2. Visitor Visa</option>
+                            <option value="tourist-visa">3. Tourist Visa</option>
+                            <option value="student-visa">4. Student Visa</option>
+                            <option value="business-visa">5. Business Visa</option>
+                            <option value="work-visa">6. Work Visa</option>
+                            <option value="pr-visa">7. PR Visa</option>
+                            <option value="family-visa">8. Family Visa</option>
+                            <option value="e-visa">9. E-Visa</option>
+                        </optgroup>
+                        <optgroup label="Other Services">
+                            <option value="passport-seva">10. Passport Seva</option>
+                            <option value="tour-package">11. Tour Package</option>
+                            <option value="air-ticket">12. Air Ticket</option>
+                            <option value="hotel-booking">13. Hotel Booking</option>
+                            <option value="currency-exchange">14. Currency Exchange</option>
+                        </optgroup>
+                        <optgroup label="Education & Training">
+                            <option value="language-courses">15. Language Courses</option>
+                            <option value="test-preparation">16. Test Preparation</option>
+                        </optgroup>
+                        <optgroup label="Career Services">
+                            <option value="job-placement">17. Job Placement Services</option>
+                        </optgroup>
+                        <optgroup label="Additional Services">
+                            <option value="document-assistance">Document Assistance</option>
+                            <option value="application-tracking">Application Tracking</option>
+                            <option value="pre-departure">Pre-departure Briefing</option>
+                        </optgroup>
+                        <option value="general-inquiry">General Inquiry</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Preferred Consultation Date</label>
+                    <input type="date" id="date" name="date">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Tell us about your visa needs or questions..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="consent" name="consent" required>
+                        <label for="consent">I consent to KB Visa Consultant processing my personal data for the purpose of responding to my inquiry and providing visa consultancy services. I understand that my data will be handled in accordance with the Privacy Policy and GDPR/PDPA regulations. *</label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+        </div>
+
+        <div>
+            <div class="contact-info">
+                <div class="contact-card">
+                    <h3>Office Address</h3>
+                    <p>112, 113, Metro Junction</p>
+                    <p>Satva Icon, Sardar Patel Ring Rd</p>
+                    <p>Nr. Vastral Gam Road, Vastral</p>
+                    <p>Ahmedabad, Gujarat 382418</p>
+                    <p>India</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Phone</h3>
+                    <p><a href="tel:+917698244204" style="color: var(--secondary-color); text-decoration: none;">+91 7698244204</a></p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Email</h3>
+                    <p><a href="mailto:kbvisaconsultant@gmail.com" style="color: var(--secondary-color); text-decoration: none;">kbvisaconsultant@gmail.com</a></p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Business Hours</h3>
+                    <p><strong>Monday - Friday:</strong> 9:00 AM - 6:00 PM</p>
+                    <p><strong>Saturday:</strong> 10:00 AM - 2:00 PM</p>
+                    <p><strong>Sunday:</strong> Closed</p>
+                </div>
+            </div>
+
+            <div style="background: var(--bg-light); padding: 2rem; border-radius: 12px; margin-top: 2rem;">
+                <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Find Us on Google Maps</h3>
+                <div style="height: 400px; border-radius: 8px; overflow: hidden; background: var(--bg-light);">
+                    <iframe 
+                        src="https://www.google.com/maps?q=KB+Visa+Consultant+112+113+Metro+Junction+Satva+Icon+Sardar+Patel+Ring+Road+Vastral+Ahmedabad+Gujarat+382418&output=embed&hl=en" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0; border-radius: 8px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="KB Visa Consultant - 112, 113, Metro Junction, Satva Icon, Sardar Patel Ring Rd, Vastral, Ahmedabad">
+                    </iframe>
+                </div>
+                <p style="margin-top: 1rem; text-align: center;">
+                    <a href="https://www.google.com/maps/search/?api=1&query=KB+Visa+Consultant+112+113+Metro+Junction+Satva+Icon+Sardar+Patel+Ring+Road+Vastral+Ahmedabad+Gujarat+382418" 
+                       target="_blank" 
+                       style="color: var(--secondary-color); text-decoration: none; font-weight: 600;">
+                        📍 Open KB Visa Consultant in Google Maps →
+                    </a>
+                </p>
+                <p style="margin-top: 0.5rem; text-align: center; font-size: 0.875rem; color: var(--text-light);">
+                    <strong>KB Visa Consultant</strong><br>
+                    112, 113, Metro Junction, Satva Icon, Sardar Patel Ring Rd, nr. Vastral Gam Road, Vastral, Ahmedabad, Gujarat 382418
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div style="background: var(--bg-light); padding: 2rem; border-radius: 12px; margin: 3rem 0;">
+        <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Privacy Notice</h3>
+        <p>Your privacy is important to us. The information you provide in this form will be used solely for the purpose of responding to your inquiry and providing visa consultancy services. We comply with GDPR (General Data Protection Regulation) and PDPA (Personal Data Protection Act) requirements. Your data will be stored securely and will not be shared with third parties without your explicit consent, except as required by law or to process your visa application. You have the right to access, correct, or delete your personal information at any time. For more information, please review our <a href="/privacy" style="color: var(--secondary-color);">Privacy Policy</a>.</p>
+    </div>
+</section>
+{% endblock %}
+

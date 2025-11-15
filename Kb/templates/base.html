@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}KB Visa Consultant - Your Trusted Visa Partner{% endblock %}</title>
+    {% block meta %}{% endblock %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    {% block schema %}{% endblock %}
+</head>
+<body>
+    <!-- Modern Animated Background -->
+    <div class="animated-bg-shapes">
+        <div class="bg-shape bg-shape-1"></div>
+        <div class="bg-shape bg-shape-2"></div>
+        <div class="bg-shape bg-shape-3"></div>
+        <div class="bg-shape bg-shape-4"></div>
+    </div>
+    <canvas id="particles-canvas"></canvas>
+    
+    <header>
+        <nav>
+            <a href="/" class="logo">KB Visa Consultant</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About Us</a></li>
+                <li class="dropdown">
+                    <a href="/services">Services ▼</a>
+                    <div class="dropdown-content" style="max-height: 500px; overflow-y: auto;">
+                        <h4 style="padding: 0.5rem 1.5rem; color: var(--primary-color); font-size: 0.875rem; font-weight: 700; text-transform: uppercase; border-bottom: 1px solid var(--border-color); margin-bottom: 0.5rem;">Visa Services</h4>
+                        <a href="/services/super-visa">1. Super Visa</a>
+                        <a href="/services/visitor-visa">2. Visitor Visa</a>
+                        <a href="/services/tourist-visa">3. Tourist Visa</a>
+                        <a href="/services/student-visa">4. Student Visa</a>
+                        <a href="/services/business-visa">5. Business Visa</a>
+                        <a href="/services/work-visa">6. Work Visa</a>
+                        <a href="/services/pr-visa">7. PR Visa</a>
+                        <a href="/services/family-visa">8. Family Visa</a>
+                        <a href="/services/e-visa">9. E-Visa</a>
+                        <h4 style="padding: 0.5rem 1.5rem; color: var(--primary-color); font-size: 0.875rem; font-weight: 700; text-transform: uppercase; border-bottom: 1px solid var(--border-color); margin: 0.5rem 0;">Other Services</h4>
+                        <a href="/services/passport-seva">10. Passport Seva</a>
+                        <a href="/services/tour-package">11. Tour Package</a>
+                        <a href="/services/air-ticket">12. Air Ticket</a>
+                        <a href="/services/hotel-booking">13. Hotel Booking</a>
+                        <a href="/services/currency-exchange">14. Currency Exchange</a>
+                        <h4 style="padding: 0.5rem 1.5rem; color: var(--primary-color); font-size: 0.875rem; font-weight: 700; text-transform: uppercase; border-bottom: 1px solid var(--border-color); margin: 0.5rem 0;">Education & Training</h4>
+                        <a href="/services/language-courses">15. Language Courses</a>
+                        <a href="/services/test-preparation">16. Test Preparation</a>
+                        <h4 style="padding: 0.5rem 1.5rem; color: var(--primary-color); font-size: 0.875rem; font-weight: 700; text-transform: uppercase; border-bottom: 1px solid var(--border-color); margin: 0.5rem 0;">Career Services</h4>
+                        <a href="/services/job-placement">17. Job Placement Services</a>
+                    </div>
+                </li>
+                <li><a href="/pricing">Pricing</a></li>
+                <li><a href="/testimonials">Testimonials</a></li>
+                <li><a href="/blog">Blog</a></li>
+                <li><a href="/faqs">FAQs</a></li>
+                <li><a href="/contact">Contact Us</a></li>
+            </ul>
+            <button class="mobile-menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>KB Visa Consultant</h3>
+                <p>Your trusted partner for visa services. We help you navigate the complex world of immigration with confidence and ease.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Twitter">t</a>
+                    <a href="#" aria-label="LinkedIn">in</a>
+                    <a href="#" aria-label="Instagram">ig</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="/">Home</a>
+                <a href="/about">About Us</a>
+                <a href="/services">Services</a>
+                <a href="/pricing">Pricing</a>
+                <a href="/contact">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <a href="/services/super-visa">Super Visa</a>
+                <a href="/services/visitor-visa">Visitor Visa</a>
+                <a href="/services/tourist-visa">Tourist Visa</a>
+                <a href="/services/student-visa">Student Visa</a>
+                <a href="/services/business-visa">Business Visa</a>
+                <a href="/services/pr-visa">PR Visa</a>
+                <a href="/services/work-visa">Work Visa</a>
+                <a href="/services/family-visa">Family Visa</a>
+                <a href="/services/e-visa">E-Visa</a>
+                <a href="/services/passport-seva">Passport Seva</a>
+                <a href="/services/tour-package">Tour Package</a>
+                <a href="/services/air-ticket">Air Ticket</a>
+                <a href="/services/hotel-booking">Hotel Booking</a>
+                <a href="/services/currency-exchange">Currency Exchange</a>
+                <a href="/services/language-courses">Language Courses</a>
+                <a href="/services/test-preparation">Test Preparation</a>
+                <a href="/services/job-placement">Job Placement</a>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Service</a>
+                <a href="/cookies">Cookie Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 KB Visa Consultant. All rights reserved.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.75rem;">Your privacy is important to us. We comply with GDPR and PDPA regulations.</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>
+
